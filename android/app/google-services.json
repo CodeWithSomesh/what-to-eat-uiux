@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "684671807759",
+    "project_id": "whattoeat-flutter-app-4319f",
+    "storage_bucket": "whattoeat-flutter-app-4319f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684671807759:android:feeb99b4c287f3ebc4ce7a",
+        "android_client_info": {
+          "package_name": "com.example.what_to_eat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd9ksGYZd4Aum8M8RxRoOZP1CiLFK-LQQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
